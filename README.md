@@ -12,14 +12,18 @@
 
 ## 👨‍💻 About Me
 
-Final-year **B.Tech CSE** student at **KPGU, Vadodara** (CGPA **9.22**, graduating 2027), based in **Surat, Gujarat**.
 
-I build and break security labs. My focus is **SIEM monitoring, log analysis, network traffic investigation and threat detection**. I am looking for a **Cybersecurity internship (SOC / VAPT)** where I can learn from real incidents and contribute from day one.
+### Hi, I'm Vatsal 👋
 
-- 🔭 Currently building: detection rules and SOC-style investigation write-ups
-- 🌱 Learning: TryHackMe **SOC Level 1**, MITRE ATT&CK, threat hunting
-- 🎯 Preparing for: **CEH exam (Dec 25, 2026)** and **TCS HackQuest Season 11 (Round 1, Dec 5, 2026)**
-- 📫 Reach me: [vatsalthummar59@gmail.com](mailto:vatsalthummar59@gmail.com)
+I'm a final-year **B.Tech Computer Science & Engineering student** with an interest in **Cybersecurity, Security Operations, and Ethical Hacking**.
+
+I enjoy exploring security tools, building hands-on labs, analyzing network traffic, and understanding how security threats are detected and investigated.
+
+- 🔭 **Exploring:** SIEM, threat detection, network security, and vulnerability assessment
+- 🌱 **Currently learning:** SOC operations, MITRE ATT&CK, and penetration testing fundamentals
+- 🛠️ **Hands-on with:** Wazuh, Wireshark, Sysmon, Linux, Windows, and Python
+- 🎯 **Open to:** Cybersecurity internships and entry-level opportunities in SOC, VAPT, and related security domains.
+
 
 ---
 
