@@ -19,8 +19,6 @@
 ## 👨‍💻 About Me
 
 
-### Hi, I'm Vatsal 👋
-
 I'm a final-year **B.Tech Computer Science & Engineering student** with an interest in **Cybersecurity, Security Operations, and Ethical Hacking**.
 
 I enjoy exploring security tools, building hands-on labs, analyzing network traffic, and understanding how security threats are detected and investigated.
