@@ -31,23 +31,51 @@ I enjoy exploring security tools, building hands-on labs, analyzing network traf
 
 ---
 
+
 ## 🛠️ Tech Stack
 
-**Security Operations & Tools**
+### 🛡️ Security Tools
 
-![Wazuh](https://img.shields.io/badge/Wazuh-SIEM-005571?style=for-the-badge&logo=wazuh&logoColor=white)
-![Sysmon](https://img.shields.io/badge/Sysmon-Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
-![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
-![Nmap](https://img.shields.io/badge/Nmap-Scanning-4682B4?style=for-the-badge)
-![Hydra](https://img.shields.io/badge/Hydra-Brute--force_Sim-B22222?style=for-the-badge)
-![MITRE ATT&CK](https://img.shields.io/badge/MITRE-ATT%26CK-E31837?style=for-the-badge)
+<p align="left">
+  <img src="https://img.shields.io/badge/Wazuh-SIEM-005571?style=for-the-badge&logo=wazuh&logoColor=white" alt="Wazuh" title="Wazuh" />
+  <img src="https://img.shields.io/badge/Sysmon-Windows_Telemetry-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Sysmon" title="Sysmon" />
+  <img src="https://img.shields.io/badge/Wireshark-Packet_Analysis-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" alt="Wireshark" title="Wireshark" />
+  <img src="https://img.shields.io/badge/Nmap-Network_Scanning-4682B4?style=for-the-badge" alt="Nmap" title="Nmap" />
+  <img src="https://img.shields.io/badge/Kali_Linux-Security_Labs-557C94?style=for-the-badge&logo=kalilinux&logoColor=white" alt="Kali Linux" title="Kali Linux" />
+  <img src="https://img.shields.io/badge/Hydra-Authentication_Testing-B22222?style=for-the-badge" alt="Hydra" title="Hydra" />
+</p>
 
-**Languages & Platforms**
+### 🌐 Networking Fundamentals & Security Frameworks
 
-<p align="left"><img src="https://skillicons.dev/icons?i=py,java,cpp,mysql,linux,ubuntu,windows,bash,git,github&theme=dark" alt="Tech stack" /></p>
+<p>
+  <img src="https://img.shields.io/badge/TCP%2FIP-2563EB?style=flat-square" alt="TCP/IP" title="TCP/IP" />
+  <img src="https://img.shields.io/badge/OSI_Model-2563EB?style=flat-square" alt="OSI Model" title="OSI Model" />
+  <img src="https://img.shields.io/badge/DNS-0EA5E9?style=flat-square" alt="DNS" title="DNS" />
+  <img src="https://img.shields.io/badge/HTTP%2FHTTPS-0EA5E9?style=flat-square" alt="HTTP/HTTPS" title="HTTP/HTTPS" />
+  <img src="https://img.shields.io/badge/DHCP-0EA5E9?style=flat-square" alt="DHCP" title="DHCP" />
+  <img src="https://img.shields.io/badge/ICMP-0EA5E9?style=flat-square" alt="ICMP" title="ICMP" />
+  <img src="https://img.shields.io/badge/TLS-16A34A?style=flat-square" alt="TLS" title="TLS" />
+  <img src="https://img.shields.io/badge/MITRE_ATT%26CK-B45309?style=flat-square" alt="MITRE ATT&CK" title="MITRE ATT&CK" />
+</p>
 
-**Networking:** TCP/IP · OSI · DNS · HTTP/HTTPS · DHCP · ICMP · TLS/SSL · Cisco Packet Tracer
+### 💻 Programming & Scripting
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python" height="48" alt="Python" title="Python" />
+  <img src="https://skillicons.dev/icons?i=cpp" height="48" alt="C++" title="C++" />
+  <img src="https://skillicons.dev/icons?i=c" height="48" alt="Bash" title="C" />
+  <img src="https://skillicons.dev/icons?i=java" height="48" alt="Bash" title="Java" />
+</p>
+
+### 🖥️ Operating Systems & Development Tools
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=linux" height="48" alt="Linux" title="Linux" />
+  <img src="https://skillicons.dev/icons?i=ubuntu" height="48" alt="Ubuntu" title="Ubuntu" />
+  <img src="https://skillicons.dev/icons?i=windows" height="48" alt="Windows" title="Windows" />
+  <img src="https://skillicons.dev/icons?i=git" height="48" alt="Git" title="Git" />
+  <img src="https://skillicons.dev/icons?i=github" height="48" alt="GitHub" title="GitHub" />
+</p>
 
 ---
 
@@ -75,28 +103,86 @@ I enjoy exploring security tools, building hands-on labs, analyzing network traf
 
 ---
 
-## 🏆 Labs, Certifications & Experience
 
-- 🔴 **TryHackMe**: Top 15% globally, 50+ rooms (Security Operations, Incident Response, Network Security). Paths in progress: Pre Security, Cyber Security 101, SOC Level 1.
-- 🚩 **CyberLabs**: 30+ CTF challenges across Web Exploitation, Cryptography, Forensics and Linux.
-- 🏢 **TCS Cybersecurity Analyst Job Simulation** (Forage, Aug 2026): IAM strategy and implementation plan.
-- 🤖 **Machine Learning Intern**, Cognifyz Technologies (Mar–Apr 2025)
-- 🌐 **Cisco Networking Academy**: Packet Tracer; Introduction to Cybersecurity
-- 🐧 **Hacker Vlog / SkillTrack (2026)**: Networking; Linux Fundamentals (Eklavya Batch-II)
+## 📈 Learning & Practice
+
+### 🔴 TryHackMe
+Hands-on cybersecurity learning through guided rooms, challenges, and learning paths.
+
+- **Focus:** Security Operations, Networking, Incident Response
+- **Profile:** [View TryHackMe Profile](https://tryhackme.com/p/mu5h1n)
+
+### 🚩 CyLab Academy
+Practical cybersecurity challenges and CTF exercises.
+
+- **Focus:** Web Exploitation, Cryptography, Digital Forensics, Linux
+- **Profile:** [View CyLab Academy Profile](https://learn.cylabacademy.org/users/mu5h1n)
+
 
 ---
 
-## 📊 GitHub Activity
 
-<p align="center"><a href="https://github.com/vatsal-thummar?tab=overview"><img src="https://prettygit.com/api/card?type=activity&username=vatsal-thummar&theme=skin-ascii&v=12" alt="Contribution activity" width="100%" /></a></p>
+## 📂 Projects
 
-<p align="center"><a href="https://github.com/vatsal-thummar?tab=repositories"><img src="https://prettygit.com/api/card?type=projects&username=vatsal-thummar&theme=skin-ascii&count=4&v=12" alt="Projects" width="100%" /></a></p>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>
+        <a href="https://github.com/vatsal-thummar/Wazuh-SIEM-Detection-Lab">
+          Wazuh SIEM Detection Lab
+        </a>
+      </h3>
+      <p>Multi-host SIEM lab using Wazuh, Windows Sysmon, Ubuntu endpoint telemetry, custom detection rules, and attack correlation.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Wazuh-SIEM-005571?style=flat-square" />
+        <img src="https://img.shields.io/badge/Sysmon-Windows-0078D6?style=flat-square" />
+        <img src="https://img.shields.io/badge/Ubuntu-Linux-E95420?style=flat-square" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>
+        <a href="https://github.com/vatsal-thummar/SOC-BruteForce-Detection">
+          SOC Brute Force Detection
+        </a>
+      </h3>
+      <p>Python-based log monitoring system that detects repeated authentication failures and suspicious login activity.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Python-Scripting-3776AB?style=flat-square&logo=python&logoColor=white" />
+        <img src="https://img.shields.io/badge/SOC-Detection-2E8B57?style=flat-square" />
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>
+        <a href="https://github.com/vatsal-thummar/Network-Traffic-Analysis-Wireshark">
+          Network Traffic Analysis
+        </a>
+      </h3>
+      <p>Network traffic investigation using Wireshark, covering DNS, ICMP, TLS handshakes, protocol hierarchy, and endpoint traffic.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Wireshark-Analysis-1679A7?style=flat-square&logo=wireshark&logoColor=white" />
+        <img src="https://img.shields.io/badge/Networking-Traffic-4682B4?style=flat-square" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>
+        <a href="https://github.com/vatsal-thummar/Water-Quality-Prediction-Dashboard">
+          Water Quality Prediction Dashboard
+        </a>
+      </h3>
+      <p>Water quality prediction using CPCB standards and Random Forest, with an interactive Streamlit dashboard.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Python-ML-3776AB?style=flat-square&logo=python&logoColor=white" />
+        <img src="https://img.shields.io/badge/Streamlit-Dashboard-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" />
+      </p>
+    </td>
+  </tr>
+</table>
 
 <p align="center">
-<a href="https://github.com/vatsal-thummar?tab=overview"><img src="https://prettygit.com/api/card?type=stats&username=vatsal-thummar&theme=skin-ascii&v=12" alt="GitHub stats" width="49%" /></a>
-<a href="https://github.com/vatsal-thummar?tab=repositories&sort=stargazers"><img src="https://prettygit.com/api/card?type=languages&username=vatsal-thummar&theme=skin-ascii&v=12" alt="Top languages" width="49%" /></a>
+  <a href="https://github.com/vatsal-thummar?tab=repositories">View all repositories →</a>
 </p>
-
 ---
 
 ## 🤝 Let's Connect
