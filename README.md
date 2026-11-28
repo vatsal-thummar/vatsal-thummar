@@ -1,10 +1,9 @@
-
 <p align="center">
   <img src="https://prettygit.com/api/card?type=typing&username=vatsal-thummar&theme=skin-ascii&lines=Hi+there+%F0%9F%91%8B%2C+I%27m+Vatsal%3BCybersecurity+%7C+SOC+%7C+VAPT%3BBuilding+hands-on+security+labs&v=12" alt="Hi there, I'm Vatsal" width="70%" />
 </p>
 
 <p align="center">
-  <img src="https://prettygit.com/api/card?type=scene&username=vatsal-thummar&theme=terminal&scene=ascii&links=LinkedIn%7Ehttps%3A%2F%2Fwww.linkedin.com%2Fin%2Fvatsalthummar%2F&v=12" alt="GitHub profile hero scene" width="100%" />
+  <img src="https://prettygit.com/api/card?type=scene&username=vatsal-thummar&theme=terminal&scene=ascii&v=12" alt="GitHub profile hero scene" width="100%" />
 </p>
 
 <p align="center">
@@ -15,22 +14,18 @@
 
 ---
 
-
 ## 👨‍💻 About Me
 
+I'm a final-year **B.Tech Computer Science & Engineering student** (CGPA **9.22**) at **KPGU, Vadodara**, based in **Surat, Gujarat**, with a strong interest in **Cybersecurity, Security Operations, and Ethical Hacking**.
 
-I'm a final-year **B.Tech Computer Science & Engineering student** with an interest in **Cybersecurity, Security Operations, and Ethical Hacking**.
-
-I enjoy exploring security tools, building hands-on labs, analyzing network traffic, and understanding how security threats are detected and investigated.
+I enjoy both sides of security: **detecting threats** (SIEM monitoring, log analysis, network traffic investigation) and **testing defenses** (controlled attack simulations in my own lab).
 
 - 🔭 **Exploring:** SIEM, threat detection, network security, and vulnerability assessment
 - 🌱 **Currently learning:** SOC operations, MITRE ATT&CK, and penetration testing fundamentals
 - 🛠️ **Hands-on with:** Wazuh, Wireshark, Sysmon, Linux, Windows, and Python
-- 🎯 **Open to:** Cybersecurity internships and entry-level opportunities in SOC, VAPT, and related security domains.
-
+- 🎯 **Open to:** Cybersecurity internships and entry-level opportunities in SOC, VAPT, and related security domains
 
 ---
-
 
 ## 🛠️ Tech Stack
 
@@ -63,8 +58,8 @@ I enjoy exploring security tools, building hands-on labs, analyzing network traf
 <p align="left">
   <img src="https://skillicons.dev/icons?i=python" height="48" alt="Python" title="Python" />
   <img src="https://skillicons.dev/icons?i=cpp" height="48" alt="C++" title="C++" />
-  <img src="https://skillicons.dev/icons?i=c" height="48" alt="Bash" title="C" />
-  <img src="https://skillicons.dev/icons?i=java" height="48" alt="Bash" title="Java" />
+  <img src="https://skillicons.dev/icons?i=c" height="48" alt="C" title="C" />
+  <img src="https://skillicons.dev/icons?i=java" height="48" alt="Java" title="Java" />
 </p>
 
 ### 🖥️ Operating Systems & Development Tools
@@ -81,100 +76,62 @@ I enjoy exploring security tools, building hands-on labs, analyzing network traf
 
 ## 🚀 Featured Projects
 
-### 🛡️ SIEM-Based Threat Detection System
-`Wazuh 4.14.7` `Sysmon` `Ubuntu 22.04` `Windows 11` `Kali Linux` `MITRE ATT&CK`
-
-- Built a Wazuh SIEM lab: manager, Ubuntu agent (auth.log, journald, UFW, Syscheck) and Windows 11 agent (Sysmon + Security Event Log).
-- Ran **10 controlled attack simulations (S1–S10)** with Nmap, Hydra and Evil-WinRM: port scans, SSH/SMB brute force, encoded PowerShell and certutil via WinRM, scheduled tasks, file-integrity changes and multi-stage chains.
-- Wrote **5 custom Wazuh rules** (level 12 and 14 alerts) for scan detection, WinRM-context PowerShell/certutil activity and multi-stage correlation.
-- Mapped detections to **MITRE ATT&CK** and documented evidence, limitations and false positives in a Capstone report.
-
-### 🌐 Network Traffic Analysis with Wireshark
-`Wireshark` `Packet Analysis` `Network Security`
-
-- Analyzed DNS, ICMP, TLS and QUIC traffic, protocol hierarchies and TLS handshakes to spot anomalous behavior.
-- Documented findings as SOC-style investigation reports.
-
-### 🐍 Python Log Monitoring & Alert System
-`Python` `Log Analysis` `Threat Detection`
-
-- Detects authentication failures and brute-force patterns using threshold-based logic per source IP.
-- Generates severity-based alerts and incident reports.
-
----
-
-
-## 📈 Learning & Practice
-
-### 🔴 TryHackMe
-Hands-on cybersecurity learning through guided rooms, challenges, and learning paths.
-
-- **Focus:** Security Operations, Networking, Incident Response
-- **Profile:** [View TryHackMe Profile](https://tryhackme.com/p/mu5h1n)
-
-### 🚩 CyLab Academy
-Practical cybersecurity challenges and CTF exercises.
-
-- **Focus:** Web Exploitation, Cryptography, Digital Forensics, Linux
-- **Profile:** [View CyLab Academy Profile](https://learn.cylabacademy.org/users/mu5h1n)
-
-
----
-
-
-## 📂 Projects
-
 <table>
   <tr>
     <td width="50%" valign="top">
       <h3>
-        <a href="https://github.com/vatsal-thummar/Wazuh-SIEM-Detection-Lab">
-          Wazuh SIEM Detection Lab
-        </a>
+        <a href="https://github.com/vatsal-thummar/Wazuh-SIEM-Detection-Lab">🛡️ Wazuh SIEM Detection Lab</a>
       </h3>
-      <p>Multi-host SIEM lab using Wazuh, Windows Sysmon, Ubuntu endpoint telemetry, custom detection rules, and attack correlation.</p>
+      <p>Multi-host SIEM lab with Windows Sysmon and Ubuntu endpoint telemetry, custom detection rules and attack correlation.</p>
+      <ul>
+        <li>Ran <b>10 controlled attack simulations</b> from Kali (Nmap, Hydra, Evil-WinRM)</li>
+        <li>Wrote <b>5 custom rules</b> (level 12 and 14 alerts)</li>
+        <li>Mapped detections to <b>MITRE ATT&amp;CK</b>, documented limitations and false positives</li>
+      </ul>
       <p>
-        <img src="https://img.shields.io/badge/Wazuh-SIEM-005571?style=flat-square" />
-        <img src="https://img.shields.io/badge/Sysmon-Windows-0078D6?style=flat-square" />
-        <img src="https://img.shields.io/badge/Ubuntu-Linux-E95420?style=flat-square" />
+        <img src="https://img.shields.io/badge/Wazuh-SIEM-005571?style=flat-square" alt="Wazuh" />
+        <img src="https://img.shields.io/badge/Sysmon-Windows-0078D6?style=flat-square" alt="Sysmon" />
+        <img src="https://img.shields.io/badge/Ubuntu-Linux-E95420?style=flat-square" alt="Ubuntu" />
       </p>
     </td>
     <td width="50%" valign="top">
       <h3>
-        <a href="https://github.com/vatsal-thummar/SOC-BruteForce-Detection">
-          SOC Brute Force Detection
-        </a>
+        <a href="https://github.com/vatsal-thummar/SOC-BruteForce-Detection">🐍 SOC Brute Force Detection</a>
       </h3>
-      <p>Python-based log monitoring system that detects repeated authentication failures and suspicious login activity.</p>
+      <p>Python log monitoring tool that detects repeated authentication failures and suspicious login activity.</p>
+      <ul>
+        <li>Threshold-based detection per source IP</li>
+        <li>Generates severity-based alerts and incident reports</li>
+      </ul>
       <p>
-        <img src="https://img.shields.io/badge/Python-Scripting-3776AB?style=flat-square&logo=python&logoColor=white" />
-        <img src="https://img.shields.io/badge/SOC-Detection-2E8B57?style=flat-square" />
+        <img src="https://img.shields.io/badge/Python-Scripting-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+        <img src="https://img.shields.io/badge/SOC-Detection-2E8B57?style=flat-square" alt="SOC Detection" />
       </p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h3>
-        <a href="https://github.com/vatsal-thummar/Network-Traffic-Analysis-Wireshark">
-          Network Traffic Analysis
-        </a>
+        <a href="https://github.com/vatsal-thummar/Network-Traffic-Analysis-Wireshark">🌐 Network Traffic Analysis</a>
       </h3>
-      <p>Network traffic investigation using Wireshark, covering DNS, ICMP, TLS handshakes, protocol hierarchy, and endpoint traffic.</p>
+      <p>Traffic investigation with Wireshark covering DNS, ICMP, TLS (including handshakes) and QUIC.</p>
+      <ul>
+        <li>Examined protocol hierarchies and active connections to spot anomalous behavior</li>
+        <li>Documented findings as SOC-style investigation reports</li>
+      </ul>
       <p>
-        <img src="https://img.shields.io/badge/Wireshark-Analysis-1679A7?style=flat-square&logo=wireshark&logoColor=white" />
-        <img src="https://img.shields.io/badge/Networking-Traffic-4682B4?style=flat-square" />
+        <img src="https://img.shields.io/badge/Wireshark-Analysis-1679A7?style=flat-square&logo=wireshark&logoColor=white" alt="Wireshark" />
+        <img src="https://img.shields.io/badge/Networking-Traffic-4682B4?style=flat-square" alt="Networking" />
       </p>
     </td>
     <td width="50%" valign="top">
       <h3>
-        <a href="https://github.com/vatsal-thummar/Water-Quality-Prediction-Dashboard">
-          Water Quality Prediction Dashboard
-        </a>
+        <a href="https://github.com/vatsal-thummar/Water-Quality-Prediction-Dashboard">💧 Water Quality Prediction Dashboard</a>
       </h3>
       <p>Water quality prediction using CPCB standards and Random Forest, with an interactive Streamlit dashboard.</p>
       <p>
-        <img src="https://img.shields.io/badge/Python-ML-3776AB?style=flat-square&logo=python&logoColor=white" />
-        <img src="https://img.shields.io/badge/Streamlit-Dashboard-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" />
+        <img src="https://img.shields.io/badge/Python-ML-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python ML" />
+        <img src="https://img.shields.io/badge/Streamlit-Dashboard-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit" />
       </p>
     </td>
   </tr>
@@ -183,6 +140,26 @@ Practical cybersecurity challenges and CTF exercises.
 <p align="center">
   <a href="https://github.com/vatsal-thummar?tab=repositories">View all repositories →</a>
 </p>
+
+---
+
+## 📈 Learning & Practice
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🔴 TryHackMe</h3>
+      <p>Guided rooms and learning paths in Security Operations, Networking and Incident Response.</p>
+      <a href="https://tryhackme.com/p/mu5h1n"><img src="https://img.shields.io/badge/TryHackMe-View_Profile-212C42?style=for-the-badge&logo=tryhackme&logoColor=white" alt="TryHackMe" /></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🚩 CyLab Academy</h3>
+      <p>Hands-on CTF challenges in Web Exploitation, Cryptography, Forensics and Linux.</p>
+      <a href="https://learn.cylabacademy.org/users/mu5h1n"><img src="https://img.shields.io/badge/CyLab_Academy-View_Profile-0A7E8C?style=for-the-badge" alt="CyLab Academy" /></a>
+    </td>
+  </tr>
+</table>
+
 ---
 
 ## 🤝 Let's Connect
