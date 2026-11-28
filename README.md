@@ -1,14 +1,20 @@
-<p align="center"><img src="https://prettygit.com/api/card?type=typing&username=vatsal-thummar&theme=skin-ascii&lines=Hi+there+%F0%9F%91%8B%2C+I%27m+Vatsal%3BAspiring+SOC+Analyst+%26+VAPT+Intern%3BBuilding+SIEM+labs%2C+hunting+threats%2C+breaking+things+legally&v=12" alt="Hi there 👋, I'm Vatsal" width="70%" /></p>
-
-<p align="center"><img src="https://prettygit.com/api/card?type=scene&username=vatsal-thummar&theme=terminal&scene=ascii&links=Email%7Evatsalthummar59%40gmail.com%3BLinkedIn%7Ehttps%3A%2F%2Fwww.linkedin.com%2Fin%2Fvatsalthummar%2F&v=12" alt="Hero scene" width="100%" /></p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Open%20to-SOC%20%2F%20VAPT%20Internships-brightgreen?style=for-the-badge" alt="Open to work" />
-  <img src="https://img.shields.io/badge/CGPA-9.22-blue?style=for-the-badge" alt="CGPA" />
+  <img src="https://prettygit.com/api/card?type=typing&username=vatsal-thummar&theme=skin-ascii&lines=Hi+there+%F0%9F%91%8B%2C+I%27m+Vatsal%3BCybersecurity+%7C+SOC+%7C+VAPT%3BBuilding+hands-on+security+labs&v=12" alt="Hi there, I'm Vatsal" width="70%" />
+</p>
+
+<p align="center">
+  <img src="https://prettygit.com/api/card?type=scene&username=vatsal-thummar&theme=terminal&scene=ascii&links=LinkedIn%7Ehttps%3A%2F%2Fwww.linkedin.com%2Fin%2Fvatsalthummar%2F&v=12" alt="GitHub profile hero scene" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Open%20to-Internships%20%26%20Entry--Level%20Roles-brightgreen?style=for-the-badge" alt="Open to opportunities" />
+  <img src="https://img.shields.io/badge/Domain-Cybersecurity-blue?style=for-the-badge" alt="Cybersecurity" />
   <img src="https://img.shields.io/badge/Graduating-2027-orange?style=for-the-badge" alt="Graduating 2027" />
 </p>
 
 ---
+
 
 ## 👨‍💻 About Me
 
