@@ -32,10 +32,11 @@ I enjoy both sides of security: **detecting threats** (SIEM monitoring, log anal
 ### 🛡️ Security Tools
 
 <p align="left">
+  <img src="https://img.shields.io/badge/Burp_Suite-Web_VAPT-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white" alt="Burp Suite" title="Burp Suite" />
   <img src="https://img.shields.io/badge/Wazuh-SIEM-005571?style=for-the-badge&logo=wazuh&logoColor=white" alt="Wazuh" title="Wazuh" />
   <img src="https://img.shields.io/badge/Sysmon-Windows_Telemetry-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Sysmon" title="Sysmon" />
   <img src="https://img.shields.io/badge/Wireshark-Packet_Analysis-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" alt="Wireshark" title="Wireshark" />
-  <img src="https://img.shields.io/badge/Nmap-Network_Scanning-4682B4?style=for-the-badge" alt="Nmap" title="Nmap" />
+  <img src="https://img.shields.io/badge/Nmap-Network_Scanning-4682B4?style=for-the-badge&logo=nmap&logoColor=white" alt="Nmap" title="Nmap" />
   <img src="https://img.shields.io/badge/Kali_Linux-Security_Labs-557C94?style=for-the-badge&logo=kalilinux&logoColor=white" alt="Kali Linux" title="Kali Linux" />
   <img src="https://img.shields.io/badge/Hydra-Authentication_Testing-B22222?style=for-the-badge" alt="Hydra" title="Hydra" />
 </p>
@@ -43,6 +44,8 @@ I enjoy both sides of security: **detecting threats** (SIEM monitoring, log anal
 ### 🌐 Networking Fundamentals & Security Frameworks
 
 <p>
+  <img src="https://img.shields.io/badge/OWASP_Top_10-DC2626?style=flat-square" alt="OWASP Top 10" title="OWASP Top 10" />
+  <img src="https://img.shields.io/badge/MITRE_ATT%26CK-B45309?style=flat-square" alt="MITRE ATT&CK" title="MITRE ATT&CK" />
   <img src="https://img.shields.io/badge/TCP%2FIP-2563EB?style=flat-square" alt="TCP/IP" title="TCP/IP" />
   <img src="https://img.shields.io/badge/OSI_Model-2563EB?style=flat-square" alt="OSI Model" title="OSI Model" />
   <img src="https://img.shields.io/badge/DNS-0EA5E9?style=flat-square" alt="DNS" title="DNS" />
@@ -50,7 +53,6 @@ I enjoy both sides of security: **detecting threats** (SIEM monitoring, log anal
   <img src="https://img.shields.io/badge/DHCP-0EA5E9?style=flat-square" alt="DHCP" title="DHCP" />
   <img src="https://img.shields.io/badge/ICMP-0EA5E9?style=flat-square" alt="ICMP" title="ICMP" />
   <img src="https://img.shields.io/badge/TLS-16A34A?style=flat-square" alt="TLS" title="TLS" />
-  <img src="https://img.shields.io/badge/MITRE_ATT%26CK-B45309?style=flat-square" alt="MITRE ATT&CK" title="MITRE ATT&CK" />
 </p>
 
 ### 💻 Programming & Scripting
@@ -96,6 +98,23 @@ I enjoy both sides of security: **detecting threats** (SIEM monitoring, log anal
     </td>
     <td width="50%" valign="top">
       <h3>
+        <a href="https://github.com/vatsal-thummar/VAPT-OWASP-Juice-Shop">🔓 Web Application VAPT (OWASP Juice Shop)</a>
+      </h3>
+      <p>Manual web application &amp; REST API vulnerability assessment using Gobuster and Burp Suite Repeater.</p>
+      <ul>
+        <li>Exploited <b>5 OWASP Top 10 vulnerabilities</b> (SQLi Auth Bypass, API IDOR, DOM XSS, Sensitive File &amp; Stack Trace Disclosure)</li>
+        <li>Documented raw HTTP PoCs, <b>CVSS v3.1</b> scores, and developer remediation</li>
+      </ul>
+      <p>
+        <img src="https://img.shields.io/badge/Burp_Suite-VAPT-FF6633?style=flat-square&logo=burpsuite&logoColor=white" alt="Burp Suite" />
+        <img src="https://img.shields.io/badge/OWASP-Top_10-DC2626?style=flat-square" alt="OWASP Top 10" />
+        <img src="https://img.shields.io/badge/Gobuster-Recon-2E8B57?style=flat-square" alt="Gobuster" />
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>
         <a href="https://github.com/vatsal-thummar/SOC-BruteForce-Detection">🐍 SOC Brute Force Detection</a>
       </h3>
       <p>Python log monitoring tool that detects repeated authentication failures and suspicious login activity.</p>
@@ -108,8 +127,6 @@ I enjoy both sides of security: **detecting threats** (SIEM monitoring, log anal
         <img src="https://img.shields.io/badge/SOC-Detection-2E8B57?style=flat-square" alt="SOC Detection" />
       </p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <h3>
         <a href="https://github.com/vatsal-thummar/Network-Traffic-Analysis-Wireshark">🌐 Network Traffic Analysis</a>
@@ -122,16 +139,6 @@ I enjoy both sides of security: **detecting threats** (SIEM monitoring, log anal
       <p>
         <img src="https://img.shields.io/badge/Wireshark-Analysis-1679A7?style=flat-square&logo=wireshark&logoColor=white" alt="Wireshark" />
         <img src="https://img.shields.io/badge/Networking-Traffic-4682B4?style=flat-square" alt="Networking" />
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>
-        <a href="https://github.com/vatsal-thummar/Water-Quality-Prediction-Dashboard">💧 Water Quality Prediction Dashboard</a>
-      </h3>
-      <p>Water quality prediction using CPCB standards and Random Forest, with an interactive Streamlit dashboard.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Python-ML-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python ML" />
-        <img src="https://img.shields.io/badge/Streamlit-Dashboard-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit" />
       </p>
     </td>
   </tr>
